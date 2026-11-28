@@ -131,7 +131,7 @@
     },
     {
       "id": "adidas_cloudfoam_comfy_amazon",
-      "name": "Adidas Cloudfoam Comfy EL (Amazon.eg — Check 44 2/3)",
+      "name": "Adidas Cloudfoam Comfy EL (Amazon.eg)",
       "mode": "category",
       "store": "amazon_eg",
       "url": "https://www.amazon.eg/s?k=adidas+cloudfoam+comfy+el&s=price-asc-rank",
@@ -142,7 +142,7 @@
     },
     {
       "id": "adidas_cloudfoam_comfy_jumia",
-      "name": "Adidas Cloudfoam Comfy EL (Jumia — Check 44 2/3)",
+      "name": "Adidas Cloudfoam Comfy EL (Jumia)",
       "mode": "category",
       "store": "jumia_eg",
       "url": "https://www.jumia.com.eg/slp/adidas-cloudfoam-comfy-el",
@@ -153,7 +153,7 @@
     },
     {
       "id": "adidas_run84_official_grey",
-      "name": "Adidas Run 84 Grey (adidas.com.eg — Check 47 1/3)",
+      "name": "Adidas Run 84 Grey (adidas.com.eg)",
       "mode": "product",
       "store": "adidas_eg",
       "url": "https://www.adidas.com.eg/en/run-84-shoes/JR8710.html",
@@ -162,7 +162,7 @@
     },
     {
       "id": "adidas_run84_official_black",
-      "name": "Adidas Run 84 Black (adidas.com.eg — Check 47 1/3)",
+      "name": "Adidas Run 84 Black (adidas.com.eg)",
       "mode": "product",
       "store": "adidas_eg",
       "url": "https://www.adidas.com.eg/en/run-84-shoes/IH8613.html",
@@ -171,7 +171,7 @@
     },
     {
       "id": "adidas_run84_jumia_black",
-      "name": "Adidas Run 84 Black (Jumia — Check 47 1/3)",
+      "name": "Adidas Run 84 Black (Jumia)",
       "mode": "product",
       "store": "jumia_eg",
       "url": "https://www.jumia.com.eg/adidas-run-84-men-sportswear-shoes-black-135356050.html",
@@ -180,7 +180,7 @@
     },
     {
       "id": "adidas_run84_amazon",
-      "name": "Adidas Run 84 (Amazon.eg — Check 47 1/3)",
+      "name": "Adidas Run 84 (Amazon.eg)",
       "mode": "category",
       "store": "amazon_eg",
       "url": "https://www.amazon.eg/s?k=adidas+run+84+men&s=price-asc-rank",
