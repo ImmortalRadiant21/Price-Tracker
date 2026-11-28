@@ -1,0 +1,37 @@
+{
+  "settings": {
+    "cairo_utc_offset": 2,
+    "quiet_hours_enabled": true,
+    "quiet_start_hour": 1,
+    "quiet_end_hour": 7,
+    "mega_deal_drop_percent": 25,
+    "cooldown_hours": 6,
+    "health_fail_threshold": 3
+  },
+  "watches": [
+    {
+      "id": "demo_amazon_ssd",
+      "name": "Samsung 990 PRO 1TB NVMe SSD",
+      "mode": "product",
+      "store": "amazon_eg",
+      "url": "https://www.amazon.eg/dp/B0BHJF2VRN",
+      "target_price": 4500,
+      "drop_percent": 15,
+      "manual_baseline_price": 5500,
+      "enabled": true
+    },
+    {
+      "id": "demo_logitech_bt_combo",
+      "name": "Logitech Bluetooth Mouse & Keyboard Bundle",
+      "mode": "category",
+      "store": "amazon_eg",
+      "url": "https://www.amazon.eg/s?k=logitech+bluetooth+keyboard+mouse+combo&s=price-asc-rank",
+      "max_price": 2200,
+      "must_include_all": ["logitech"],
+      "must_include_any": ["bluetooth", "multi-device", "mk470", "mk850", "pebble", "k380"],
+      "must_include_bundle_words": ["combo", "bundle", "keyboard and mouse", "keyboard & mouse", "set"],
+      "must_exclude": ["case", "cover", "sleeve", "pad", "receiver", "dongle", "sticker", "skin", "stand"],
+      "enabled": true
+    }
+  ]
+}
