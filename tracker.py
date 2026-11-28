@@ -695,7 +695,7 @@ def process_category_watch(watch, state, settings):
             f"👉 BUY NOW: {card['url']}"
         )
         if send_telegram(msg):
-            state"alerts" = {
+            state"alerts" = {.
                 "price": final_price,
                 "ts": int(time.time()),
                 "was_out_of_stock": False,
