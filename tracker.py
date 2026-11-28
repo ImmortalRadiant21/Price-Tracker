@@ -5,7 +5,7 @@ import re
 import statistics
 import time
 from datetime import datetime, timedelta, timezone
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
 from curl_cffi import requests as curl_requests
@@ -68,6 +68,8 @@ def send_telegram(text):
     }
     try:
         r = curl_requests.post(api_url, json=payload, timeout=20)
+        if r.status_code != 200:
+            print(f"[ERROR] Telegram API returned {r.status_code}: {r.text}")
         return r.status_code == 200
     except Exception as e:
         print(f"[ERROR] Telegram send failed: {e}")
@@ -413,7 +415,6 @@ def parse_category_cards(store, base_url, html):
             })
         return cards
 
-    # Generic fallback for 2B, B.TECH, Raya, international category pages
     for item in soup.select("li.product-item, div.product-item, div.product-card, article.product"):
         link_el = item.select_one("a[href]")
         title_el = item.select_one("a.product-item-link, h2, h3, .product-title")
@@ -490,7 +491,6 @@ def record_health_success(state, watch):
 def update_baseline_history(state, key, price):
     now_ts = int(time.time())
     hist = state["history"].get(key, [])
-    # Record a baseline snapshot at most once every 4 hours to keep git commits tiny
     if not hist or (now_ts - hist[-1]["ts"]) >= 4 * 3600:
         hist.append({"ts": now_ts, "price": price})
         state["history"][key] = hist[-60:]
@@ -517,7 +517,6 @@ def should_send_deal_alert(state, alert_key, price, in_stock, cooldown_hours):
     elapsed_hours = (now_ts - prev.get("ts", 0)) / 3600.0
     if elapsed_hours >= cooldown_hours:
         return True
-    # Break cooldown immediately if price drops another 3%+
     if price <= prev.get("price", price) * 0.97:
         return True
     return False
@@ -663,7 +662,6 @@ def process_category_watch(watch, state, settings):
         if c["price"] <= max_price and matches_category_rules(c["title"], watch)
     ]
 
-    # Verify top 3 matching candidates directly on their product pages for stock & seller
     verified_count = 0
     for card in sorted(matches, key=lambda x: x["price"])[:3]:
         if not should_send_deal_alert(state, card["url"], card["price"], True, cooldown_h):
@@ -695,7 +693,7 @@ def process_category_watch(watch, state, settings):
             f"👉 BUY NOW: {card['url']}"
         )
         if send_telegram(msg):
-            state"alerts" = {.
+            state["alerts"][card["url"]] = {
                 "price": final_price,
                 "ts": int(time.time()),
                 "was_out_of_stock": False,
