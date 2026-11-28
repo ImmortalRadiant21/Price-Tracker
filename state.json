@@ -2,6 +2,26 @@
   "alerts": {
     "https://www.amazon.eg/dp/B0BHJF2VRN": {
       "was_out_of_stock": true
+    },
+    "https://www.rayashop.com/en/tcl-frameless-55-inch-4k-uhd-smart-qd-mini-led-tv-with-built-in-receiver-55c6k": {
+      "was_out_of_stock": true
+    },
+    "https://btech.com/en/p/b1419c4b-c394-4341-b0f7-bdf3a5b7622e": {
+      "was_out_of_stock": true
+    },
+    "https://www.raneen.com/en/el1141265blk": {
+      "was_out_of_stock": true
+    },
+    "https://www.rayashop.com/en/samsung-m80h-55-inch-4k-uhd-smart-mini-led-tv-with-built-in-receiver-ua55m80h-1": {
+      "was_out_of_stock": true
+    },
+    "https://btech.com/en/p/34b20b1e-c8f8-43c5-8c0d-4a24f86e31ce": {
+      "was_out_of_stock": true
+    },
+    "https://www.amazon.eg/-/en/X1800Pro-Wireless-Keyboard-Bluetooth-Resistant/dp/B0CNKNHG1V/ref=sr_1_2": {
+      "price": 699.0,
+      "ts": 1795847482,
+      "was_out_of_stock": false
     }
   },
   "history": {},
@@ -16,6 +36,96 @@
       "last_alert_ts": 1795847115,
       "alerted": true,
       "last_error": "HTTP 503 (Blocked by store anti-bot)"
+    },
+    "tcl_55c6k_amazon": {
+      "count": 1,
+      "last_alert_ts": 0,
+      "alerted": false,
+      "last_error": "Anti-Bot / CAPTCHA triggered (automated access to amazon data)"
+    },
+    "tcl_55c6k_jumia": {
+      "count": 1,
+      "last_alert_ts": 0,
+      "alerted": false,
+      "last_error": "HTTP 403 (Blocked by store anti-bot)"
+    },
+    "tcl_55c6k_elaraby": {
+      "count": 1,
+      "last_alert_ts": 0,
+      "alerted": false,
+      "last_error": "HTTP 404"
+    },
+    "tcl_55c6k_carrefour": {
+      "count": 1,
+      "last_alert_ts": 0,
+      "alerted": false,
+      "last_error": "HTTP 403 (Blocked by store anti-bot)"
+    },
+    "samsung_55m80h_jumia": {
+      "count": 1,
+      "last_alert_ts": 0,
+      "alerted": false,
+      "last_error": "HTTP 403 (Blocked by store anti-bot)"
+    },
+    "samsung_55m80h_carrefour": {
+      "count": 1,
+      "last_alert_ts": 0,
+      "alerted": false,
+      "last_error": "HTTP 403 (Blocked by store anti-bot)"
+    },
+    "samsung_55m80h_official": {
+      "count": 1,
+      "last_alert_ts": 0,
+      "alerted": false,
+      "last_error": "Anti-Bot / CAPTCHA triggered (akamai)"
+    },
+    "adidas_cloudfoam_comfy_jumia": {
+      "count": 1,
+      "last_alert_ts": 0,
+      "alerted": false,
+      "last_error": "HTTP 403 (Blocked by store anti-bot)"
+    },
+    "adidas_run84_official_grey": {
+      "count": 1,
+      "last_alert_ts": 0,
+      "alerted": false,
+      "last_error": "HTTP 403 (Blocked by store anti-bot)"
+    },
+    "adidas_run84_official_black": {
+      "count": 1,
+      "last_alert_ts": 0,
+      "alerted": false,
+      "last_error": "HTTP 403 (Blocked by store anti-bot)"
+    },
+    "adidas_run84_jumia_black": {
+      "count": 1,
+      "last_alert_ts": 0,
+      "alerted": false,
+      "last_error": "HTTP 403 (Blocked by store anti-bot)"
+    },
+    "adidas_run84_amazon": {
+      "count": 1,
+      "last_alert_ts": 0,
+      "alerted": false,
+      "last_error": "HTTP 503 (Blocked by store anti-bot)"
+    },
+    "rapoo_8000m_jumia": {
+      "count": 1,
+      "last_alert_ts": 0,
+      "alerted": false,
+      "last_error": "HTTP 403 (Blocked by store anti-bot)"
+    },
+    "rapoo_8210m_sigma": {
+      "count": 1,
+      "last_alert_ts": 0,
+      "alerted": false,
+      "last_error": "HTTP 403 (Blocked by store anti-bot)"
+    },
+    "kb_mouse_bt_jumia_search": {
+      "count": 1,
+      "last_alert_ts": 0,
+      "alerted": false,
+      "last_error": "HTTP 403 (Blocked by store anti-bot)"
     }
   }
 }
