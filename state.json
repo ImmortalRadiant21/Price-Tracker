@@ -7,13 +7,13 @@
   "history": {},
   "failures": {
     "demo_amazon_ssd": {
-      "count": 1,
+      "count": 2,
       "last_alert_ts": 0,
       "alerted": false,
-      "last_error": "Anti-Bot / CAPTCHA triggered (automated access to amazon data)"
+      "last_error": "HTTP 503 (Blocked by store anti-bot)"
     },
     "demo_logitech_bt_combo": {
-      "count": 1,
+      "count": 2,
       "last_alert_ts": 0,
       "alerted": false,
       "last_error": "HTTP 503 (Blocked by store anti-bot)"
