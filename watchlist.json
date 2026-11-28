@@ -1,7 +1,7 @@
 {
   "settings": {
     "cairo_utc_offset": 2,
-    "quiet_hours_enabled": true,
+    "quiet_hours_enabled": false,
     "quiet_start_hour": 1,
     "quiet_end_hour": 7,
     "mega_deal_drop_percent": 25,
