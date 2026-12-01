@@ -6,7 +6,7 @@
     "quiet_end_hour": 7,
     "mega_deal_drop_percent": 25,
     "cooldown_hours": 6,
-    "health_fail_threshold": 3
+    "health_fail_threshold": 1
   },
   "watches": [
     {
@@ -195,10 +195,10 @@
       "mode": "category",
       "store": "amazon_eg",
       "url": "https://www.amazon.eg/s?k=keyboard+and+mouse+combo&rh=p_123%3A213704%257C248854%257C48431%2Cp_n_g-1003377746111%3A29840705031&s=price-asc-rank&dc&crid=3CSCGS7YRTQCO&qid=1795846033&rnid=29840687031&sprefix=keyboard+and+mouse+combo+%2Caps%2C199&ref=sr_st_price-asc-rank&ds=v1%3Aa%2FFidI1wiifaBWxCMr8K%2FZoKR%2F78uuox5v43D2aT6sY",
-      "max_price": 1000,
+      "max_price": 579,
       "must_include_any": ["logitech", "rapoo", "ugreen"],
       "must_include_bundle_words": ["combo", "set", "bundle", "mouse"],
-      "must_exclude": ["pad", "mat", "bag", "case", "cover", "sticker", "wrist", "keycap"],
+      "must_exclude": ["pad", "mat", "bag", "case", "cover", "sticker", "wrist", "keycap", "x1800", "x1800s", "x1800pro", "mk220", "mk235", "mk270", "mk295"],
       "enabled": true
     },
     {
@@ -207,7 +207,7 @@
       "mode": "product",
       "store": "jumia_eg",
       "url": "https://www.jumia.com.eg/rapoo-combo-wireless-mouse-keyboard-8000m-black-111729288.html",
-      "target_price": 1000,
+      "target_price": 579,
       "enabled": true
     },
     {
@@ -216,7 +216,7 @@
       "mode": "product",
       "store": "sigma",
       "url": "https://www.sigma-computer.com/en/item?id=rapoo-8210m-wireless-keyboard-and-mouse-combo-optical-mouse-englisharabic-black-ytverorvz3jt",
-      "target_price": 1000,
+      "target_price": 579,
       "enabled": true
     },
     {
@@ -225,10 +225,10 @@
       "mode": "category",
       "store": "jumia_eg",
       "url": "https://www.jumia.com.eg/catalog/?q=bluetooth+keyboard+mouse+combo&sort=lowest-price",
-      "max_price": 580,
+      "max_price": 579,
       "must_include_any": ["logitech", "rapoo", "ugreen"],
       "must_include_bundle_words": ["combo", "set", "mouse"],
-      "must_exclude": ["pad", "mat", "bag", "case", "cover", "sticker"],
+      "must_exclude": ["pad", "mat", "bag", "case", "cover", "sticker", "x1800", "x1800s", "x1800pro", "mk220", "mk235", "mk270", "mk295"],
       "enabled": true
     },
     {
@@ -237,7 +237,7 @@
       "mode": "category",
       "store": "2b",
       "url": "https://2b.com.eg/en/computers/computer-accessories/keyboards-mouse/logitech.html",
-      "max_price": 500,
+      "max_price": 579,
       "must_include_all": ["combo"],
       "must_include_any": ["bluetooth", "multi", "pebble", "mk850", "mx"],
       "must_exclude": ["pad", "mat", "bag", "case"],
@@ -249,10 +249,10 @@
       "mode": "category",
       "store": "amazon_eg",
       "url": "https://www.amazon.eg/s?k=64gb+usb+c+flash+drive&s=price-asc-rank",
-      "max_price": 500,
+      "max_price": 499,
       "must_include_all": ["64"],
-      "must_include_any": ["type-c", "type c", "usb-c", "usb c"],
-      "must_exclude": ["cable", "adapter", "hub", "charger", "phone", "microsd", "sd card", "memory card"],
+      "must_include_any": ["type-c", "type c", "usb-c", "usb c", "dual drive"],
+      "must_exclude": ["cable", "adapter", "reader", "hub", "charger", "phone", "microsd", "sd card", "memory card", "pack of", "16gb", "32gb", "128gb"],
       "enabled": true
     },
     {
@@ -261,10 +261,10 @@
       "mode": "category",
       "store": "jumia_eg",
       "url": "https://www.jumia.com.eg/mlp-64gb-flash-drives/?sort=lowest-price",
-      "max_price": 500,
+      "max_price": 499,
       "must_include_all": ["64"],
-      "must_include_any": ["type-c", "type c", "usb-c", "usb c"],
-      "must_exclude": ["cable", "adapter", "hub", "charger", "microsd", "sd card"],
+      "must_include_any": ["type-c", "type c", "usb-c", "usb c", "dual drive"],
+      "must_exclude": ["cable", "adapter", "reader", "hub", "charger", "microsd", "sd card", "pack of", "16gb", "32gb", "128gb"],
       "enabled": true
     },
     {
@@ -273,10 +273,10 @@
       "mode": "category",
       "store": "raya",
       "url": "https://www.rayashop.com/en/computers/computer-accessories/usb-flash-drives",
-      "max_price": 500,
+      "max_price": 499,
       "must_include_all": ["64"],
-      "must_include_any": ["type-c", "type c", "usb-c", "usb c"],
-      "must_exclude": ["cable", "adapter", "hub", "charger"],
+      "must_include_any": ["type-c", "type c", "usb-c", "usb c", "dual drive"],
+      "must_exclude": ["cable", "adapter", "reader", "hub", "charger", "16gb", "32gb", "128gb"],
       "enabled": true
     },
     {
@@ -285,10 +285,10 @@
       "mode": "category",
       "store": "2b",
       "url": "https://2b.com.eg/en/computers/storage/usb-flash-drives.html",
-      "max_price": 500,
+      "max_price": 499,
       "must_include_all": ["64"],
-      "must_include_any": ["type-c", "type c", "usb-c", "usb c"],
-      "must_exclude": ["cable", "adapter", "hub", "charger"],
+      "must_include_any": ["type-c", "type c", "usb-c", "usb c", "dual drive"],
+      "must_exclude": ["cable", "adapter", "reader", "hub", "charger", "16gb", "32gb", "128gb"],
       "enabled": true
     },
     {
@@ -297,7 +297,7 @@
       "mode": "product",
       "store": "sigma",
       "url": "https://sigma-computer.com/ar/item?id=9f4a4b3e-c21a-4f11-9ce7-a9f49768487b",
-      "target_price": 500,
+      "target_price": 499,
       "enabled": true
     }
   ]
