@@ -486,109 +486,108 @@
       "last_error": "HTTP 503 (Blocked by store anti-bot)"
     },
     "tcl_55c6k_amazon": {
-      "count": 3,
-      "last_alert_ts": 1796363418,
-      "alerted": true,
-      "last_error": "Anti-Bot / CAPTCHA triggered (automated access to amazon data)"
+      "count": 0,
+      "last_alert_ts": 0,
+      "alerted": false
     },
     "tcl_55c6k_jumia": {
-      "count": 1721,
+      "count": 1722,
       "last_alert_ts": 1796324722,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "tcl_55c6k_elaraby": {
-      "count": 1721,
+      "count": 1722,
       "last_alert_ts": 1796325031,
       "alerted": true,
       "last_error": "HTTP 404"
     },
     "tcl_55c6k_carrefour": {
-      "count": 1721,
+      "count": 1722,
       "last_alert_ts": 1796324733,
       "alerted": true,
       "last_error": "Network/Timeout error: Failed to perform, curl: (92) HTTP/2 stream 1 reset by server (error 0x2 INTERNAL_ERROR). See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
     },
     "samsung_55m80h_jumia": {
-      "count": 1721,
+      "count": 1722,
       "last_alert_ts": 1796324738,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "samsung_55m80h_carrefour": {
-      "count": 1721,
+      "count": 1722,
       "last_alert_ts": 1796324744,
       "alerted": true,
       "last_error": "Network/Timeout error: Failed to perform, curl: (92) HTTP/2 stream 1 reset by server (error 0x2 INTERNAL_ERROR). See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
     },
     "samsung_55m80h_official": {
-      "count": 1721,
+      "count": 1722,
       "last_alert_ts": 1796324750,
       "alerted": true,
       "last_error": "Anti-Bot / CAPTCHA triggered (akamai)"
     },
     "adidas_cloudfoam_comfy_jumia": {
-      "count": 1721,
+      "count": 1722,
       "last_alert_ts": 1796324760,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "adidas_run84_official_grey": {
-      "count": 1721,
+      "count": 1722,
       "last_alert_ts": 1796324765,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "adidas_run84_official_black": {
-      "count": 101,
+      "count": 102,
       "last_alert_ts": 1796333752,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "adidas_run84_jumia_black": {
-      "count": 1721,
+      "count": 1722,
       "last_alert_ts": 1796324771,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "adidas_run84_amazon": {
-      "count": 43,
+      "count": 44,
       "last_alert_ts": 1796351464,
       "alerted": true,
       "last_error": "HTTP 503 (Blocked by store anti-bot)"
     },
     "rapoo_8000m_jumia": {
-      "count": 1721,
+      "count": 1722,
       "last_alert_ts": 1796324781,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "rapoo_8210m_sigma": {
-      "count": 174,
+      "count": 175,
       "last_alert_ts": 1796355368,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "kb_mouse_bt_jumia_search": {
-      "count": 1721,
+      "count": 1722,
       "last_alert_ts": 1796324789,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "adidas_cloudfoam_comfy_amazon": {
-      "count": 69,
+      "count": 70,
       "last_alert_ts": 1796343341,
       "alerted": true,
       "last_error": "HTTP 503 (Blocked by store anti-bot)"
     },
     "samsung_55m80h_amazon_search": {
-      "count": 12,
+      "count": 13,
       "last_alert_ts": 1796360743,
       "alerted": true,
       "last_error": "HTTP 503 (Blocked by store anti-bot)"
     },
     "kb_mouse_bt_amazon": {
-      "count": 15,
+      "count": 16,
       "last_alert_ts": 1796359865,
       "alerted": true,
       "last_error": "HTTP 503 (Blocked by store anti-bot)"
@@ -599,31 +598,31 @@
       "alerted": false
     },
     "kb_mouse_bt_2b": {
-      "count": 467,
+      "count": 468,
       "last_alert_ts": 1796354179,
       "alerted": true,
       "last_error": "No product cards parsed on search page (layout/block)"
     },
     "usbc_flash_64gb_amazon": {
-      "count": 5,
+      "count": 6,
       "last_alert_ts": 1796362873,
       "alerted": true,
       "last_error": "HTTP 503 (Blocked by store anti-bot)"
     },
     "usbc_flash_64gb_jumia": {
-      "count": 1713,
+      "count": 1714,
       "last_alert_ts": 1796327198,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "usbc_flash_64gb_raya": {
-      "count": 1713,
+      "count": 1714,
       "last_alert_ts": 1796326290,
       "alerted": true,
       "last_error": "No product cards parsed on search page (layout/block)"
     },
     "usbc_flash_64gb_sigma": {
-      "count": 174,
+      "count": 175,
       "last_alert_ts": 1796355387,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
