@@ -717,91 +717,94 @@
       "alerted": false
     },
     "tcl_55c6k_jumia": {
-      "count": 3301,
+      "count": 3302,
       "last_alert_ts": 1796802021,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "tcl_55c6k_elaraby": {
-      "count": 0,
-      "last_alert_ts": 0,
-      "alerted": false
+      "count": 1,
+      "last_alert_ts": 1796839853,
+      "alerted": true,
+      "last_error": "HTTP 404"
     },
     "tcl_55c6k_carrefour": {
-      "count": 3301,
+      "count": 3302,
       "last_alert_ts": 1796802029,
       "alerted": true,
       "last_error": "Network/Timeout error: Failed to perform, curl: (92) HTTP/2 stream 1 reset by server (error 0x2 INTERNAL_ERROR). See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
     },
     "samsung_55m80h_jumia": {
-      "count": 3301,
+      "count": 3302,
       "last_alert_ts": 1796802033,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "samsung_55m80h_carrefour": {
-      "count": 3301,
+      "count": 3302,
       "last_alert_ts": 1796802039,
       "alerted": true,
       "last_error": "Network/Timeout error: Failed to perform, curl: (92) HTTP/2 stream 1 reset by server (error 0x2 INTERNAL_ERROR). See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
     },
     "samsung_55m80h_official": {
-      "count": 3301,
+      "count": 3302,
       "last_alert_ts": 1796802044,
       "alerted": true,
       "last_error": "Anti-Bot / CAPTCHA triggered (akamai)"
     },
     "adidas_cloudfoam_comfy_jumia": {
-      "count": 3301,
+      "count": 3302,
       "last_alert_ts": 1796802053,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "adidas_run84_official_grey": {
-      "count": 3301,
+      "count": 3302,
       "last_alert_ts": 1796802056,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "adidas_run84_official_black": {
-      "count": 1681,
+      "count": 1682,
       "last_alert_ts": 1796811376,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "adidas_run84_jumia_black": {
-      "count": 3301,
+      "count": 3302,
       "last_alert_ts": 1796802063,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "adidas_run84_amazon": {
-      "count": 0,
-      "last_alert_ts": 0,
-      "alerted": false
+      "count": 1,
+      "last_alert_ts": 1796839907,
+      "alerted": true,
+      "last_error": "No product cards parsed on search page (layout/block)"
     },
     "rapoo_8000m_jumia": {
-      "count": 3301,
+      "count": 3302,
       "last_alert_ts": 1796802070,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "rapoo_8210m_sigma": {
-      "count": 5,
+      "count": 6,
       "last_alert_ts": 1796838369,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "kb_mouse_bt_jumia_search": {
-      "count": 3301,
+      "count": 3302,
       "last_alert_ts": 1796802075,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "adidas_cloudfoam_comfy_amazon": {
-      "count": 0,
-      "last_alert_ts": 0,
-      "alerted": false
+      "count": 1,
+      "last_alert_ts": 1796839894,
+      "alerted": true,
+      "last_error": "HTTP 503 (Blocked by store anti-bot)"
     },
     "samsung_55m80h_amazon_search": {
       "count": 0,
@@ -809,50 +812,50 @@
       "alerted": false
     },
     "kb_mouse_bt_amazon": {
-      "count": 0,
-      "last_alert_ts": 0,
-      "alerted": false
+      "count": 1,
+      "last_alert_ts": 1796839909,
+      "alerted": true,
+      "last_error": "No product cards parsed on search page (layout/block)"
     },
     "tcl_55c6k_raneen": {
-      "count": 1,
-      "last_alert_ts": 1796839549,
-      "alerted": true,
-      "last_error": "HTTP 405"
-    },
-    "kb_mouse_bt_2b": {
-      "count": 2047,
-      "last_alert_ts": 1796831174,
-      "alerted": true,
-      "last_error": "HTTP 403 (Blocked by store anti-bot)"
-    },
-    "usbc_flash_64gb_amazon": {
       "count": 0,
       "last_alert_ts": 0,
       "alerted": false
     },
+    "kb_mouse_bt_2b": {
+      "count": 2048,
+      "last_alert_ts": 1796831174,
+      "alerted": true,
+      "last_error": "No product cards parsed on search page (layout/block)"
+    },
+    "usbc_flash_64gb_amazon": {
+      "count": 1,
+      "last_alert_ts": 1796839920,
+      "alerted": true,
+      "last_error": "No product cards parsed on search page (layout/block)"
+    },
     "usbc_flash_64gb_jumia": {
-      "count": 3293,
+      "count": 3294,
       "last_alert_ts": 1796804485,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "usbc_flash_64gb_raya": {
-      "count": 3293,
+      "count": 3294,
       "last_alert_ts": 1796803282,
       "alerted": true,
-      "last_error": "No product cards parsed on search page (layout/block)"
+      "last_error": "Network/Timeout error: Failed to perform, curl: (28) Operation timed out after 25001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
     },
     "usbc_flash_64gb_sigma": {
-      "count": 5,
+      "count": 6,
       "last_alert_ts": 1796838388,
       "alerted": true,
       "last_error": "HTTP 403 (Blocked by store anti-bot)"
     },
     "usbc_flash_64gb_2b": {
-      "count": 1,
-      "last_alert_ts": 1796839613,
-      "alerted": true,
-      "last_error": "HTTP 403 (Blocked by store anti-bot)"
+      "count": 0,
+      "last_alert_ts": 0,
+      "alerted": false
     },
     "tcl_55c6k_btech": {
       "count": 0,
@@ -870,9 +873,10 @@
       "alerted": false
     },
     "tcl_55c6k_raya": {
-      "count": 0,
-      "last_alert_ts": 0,
-      "alerted": false
+      "count": 1,
+      "last_alert_ts": 1796839841,
+      "alerted": true,
+      "last_error": "Network/Timeout error: Failed to perform, curl: (28) Operation timed out after 25001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
     }
   }
 }
